@@ -1,7 +1,7 @@
 # Fine-Grained Classification of Deer Species using Deep Learning
 
 ## 🔬 Project Repository
-[DL-Project GitHub]([https://github.com/saadi54humayun/DL-Project](https://github.com/Usman-Alam/Deer-Species-Classification-Using-Neural-Networks))
+[DL-Project GitHub](https://github.com/Usman-Alam/Deer-Species-Classification-Using-Neural-Networks))
 
 ---
 
